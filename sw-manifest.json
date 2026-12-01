@@ -1,14 +1,14 @@
 {
   "build": {
-    "shell": "539a4ebe9d",
+    "shell": "273f7e7768",
     "media": "b94ee558a5"
   },
   "shell": [
     "/index.html",
     "/manifest.webmanifest",
     "/favicon.svg",
-    "/assets/index-D16VGpGI.js",
-    "/assets/index-J6xVUuop.css",
+    "/assets/index-D4E_pCRM.js",
+    "/assets/index-Df7mlM8j.css",
     "/icons/apple-touch-icon.png",
     "/icons/icon-192.png",
     "/icons/icon-512.png",
